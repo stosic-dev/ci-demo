@@ -1,4 +1,4 @@
-name: CI (.NET)
+name: Izgradnja i testiranje kalkulatora (.NET)
 
 on:
   push:
@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   build_and_test:
+    name: Izgradnja i pokretanje testova
     runs-on: ubuntu-latest
     steps:
      - name: Checkout
