@@ -46,7 +46,7 @@ public class CalculatorServiceTests
     public void Max_ReturnsLargerNumber()
     {
         var result = _calculator.Max(7, 3);
-        Assert.Equal(3, result);
+        Assert.Equal(7, result);
     }
 
 }
