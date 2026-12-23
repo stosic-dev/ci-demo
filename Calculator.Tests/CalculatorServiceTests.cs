@@ -42,4 +42,11 @@ public class CalculatorServiceTests
         Assert.Equal(12, result);
     }
 
+    [Fact]
+    public void Max_ReturnsLargerNumber()
+    {
+        var result = _calculator.Max(7, 3);
+        Assert.Equal(3, result);
+    }
+
 }
