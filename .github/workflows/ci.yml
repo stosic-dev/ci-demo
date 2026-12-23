@@ -47,3 +47,10 @@ jobs:
 
      - name: Test
        run: dotnet test --no-restore
+
+  windows-info:
+    name: Informacije o .NET okruženju (Windows)
+    runs-on: windows-latest
+    steps:
+     - name: Prikaz .NET informacija
+       run: dotnet --info
